@@ -1,0 +1,13 @@
+{
+  "product": "Viper RAW",
+  "line": "base",
+  "version": "2026.12.28.02",
+  "notes": [
+    "Shorter wording throughout, in standard photo editing terms",
+    "Fix sizing at every window size"
+  ],
+  "date": "2026-12-28T23:19:16.608Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/ViperRAW-Updates/HEAD/files/base-2026.12.28.02/web.zip",
+  "sha256": "3481a77128c45af6439258b0533674c936b3fe1c4b1bb63d09fb0c8e5c302562",
+  "size": 9541428
+}
