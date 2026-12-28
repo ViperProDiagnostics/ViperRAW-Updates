@@ -1,0 +1,12 @@
+{
+  "product": "Viper RAW",
+  "line": "base",
+  "version": "2026.12.28.03",
+  "notes": [
+    "Open folders, import and export in the installed Windows app"
+  ],
+  "date": "2026-12-28T23:41:30.432Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/ViperRAW-Updates/HEAD/files/base-2026.12.28.03/web.zip",
+  "sha256": "1fa2571ddd43cb9cf82378a8f7c371f58bed4c0ee2104b0f50bff4d04304a53b",
+  "size": 9542610
+}
