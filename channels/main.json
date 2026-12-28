@@ -1,13 +1,12 @@
 {
   "product": "Viper RAW",
   "installId": "",
-  "version": "2026.12.28.02",
+  "version": "2026.12.28.03",
   "notes": [
-    "Shorter wording throughout, in standard photo editing terms",
-    "Fix sizing at every window size"
+    "Open folders, import and export in the installed Windows app"
   ],
-  "date": "2026-12-28T23:19:19.252Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/ViperRAW-Updates/HEAD/files/base-2026.12.28.02/web.zip",
-  "sha256": "3481a77128c45af6439258b0533674c936b3fe1c4b1bb63d09fb0c8e5c302562",
-  "size": 9541428
+  "date": "2026-12-28T23:41:32.984Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/ViperRAW-Updates/HEAD/files/base-2026.12.28.03/web.zip",
+  "sha256": "1fa2571ddd43cb9cf82378a8f7c371f58bed4c0ee2104b0f50bff4d04304a53b",
+  "size": 9542610
 }
