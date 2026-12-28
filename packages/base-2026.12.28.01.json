@@ -1,0 +1,12 @@
+{
+  "product": "Viper RAW",
+  "line": "base",
+  "version": "2026.12.28.01",
+  "notes": [
+    "First working version of Viper RAW"
+  ],
+  "date": "2026-12-28T22:44:48.263Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/ViperRAW-Updates/HEAD/files/base-2026.12.28.01/web.zip",
+  "sha256": "e71d3625bcd49dbcbdb6f96b019f390eb2a9dc87f79d506960cf03579746ac94",
+  "size": 9541776
+}
