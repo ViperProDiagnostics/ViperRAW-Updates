@@ -1,12 +1,12 @@
 {
   "product": "Viper RAW",
   "installId": "",
-  "version": "2026.12.28.06",
+  "version": "2026.12.28.07",
   "notes": [
-    "Layers panel, effect brushes, paint to select, brush sizing with the mouse, a much stronger subject finder, and a restrained Auto Edit"
+    "RAW photos start from the camera's own tone and color; Auto Edit adds depth and separation, frames tighter and toward the side the animal faces, with a Facing control"
   ],
-  "date": "2026-12-29T01:16:15.665Z",
-  "url": "https://github.com/ViperProDiagnostics/ViperRAW-Updates/releases/download/base-2026.12.28.06/web.zip",
-  "sha256": "1faf974203592b27810890de0e20866a3030810288782d1b1c16494b46186745",
-  "size": 47390128
+  "date": "2026-12-29T01:57:33.065Z",
+  "url": "https://github.com/ViperProDiagnostics/ViperRAW-Updates/releases/download/base-2026.12.28.07/web.zip",
+  "sha256": "235f545b523e79b1dc513237656539cc99e96cfe387082b72de3f40904b0780e",
+  "size": 47392375
 }
