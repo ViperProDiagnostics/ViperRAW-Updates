@@ -1,12 +1,12 @@
 {
   "product": "Viper RAW",
   "installId": "",
-  "version": "2026.12.28.04",
+  "version": "2026.12.28.05",
   "notes": [
-    "Rebuild Auto Edit: choose from finished edits, layered masks, composed crops, sliding split"
+    "Remember folders, the open photo, edits and stacks; open folders right after an update"
   ],
-  "date": "2026-12-29T00:13:33.086Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/ViperRAW-Updates/HEAD/files/base-2026.12.28.04/web.zip",
-  "sha256": "9c66de8ecc15b54909a0526996709b208e6b7fb88aa6de831cb7beb0b478174d",
-  "size": 9549364
+  "date": "2026-12-29T00:33:52.224Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/ViperRAW-Updates/HEAD/files/base-2026.12.28.05/web.zip",
+  "sha256": "c500aa53c67418fbbde42dd29c73265da24e9a911ccc1aa3b550e12fc68e7bba",
+  "size": 9552965
 }
