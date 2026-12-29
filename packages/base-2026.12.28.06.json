@@ -1,0 +1,12 @@
+{
+  "product": "Viper RAW",
+  "line": "base",
+  "version": "2026.12.28.06",
+  "notes": [
+    "Layers panel, effect brushes, paint to select, brush sizing with the mouse, a much stronger subject finder, and a restrained Auto Edit"
+  ],
+  "date": "2026-12-29T01:16:13.328Z",
+  "url": "https://github.com/ViperProDiagnostics/ViperRAW-Updates/releases/download/base-2026.12.28.06/web.zip",
+  "sha256": "1faf974203592b27810890de0e20866a3030810288782d1b1c16494b46186745",
+  "size": 47390128
+}
