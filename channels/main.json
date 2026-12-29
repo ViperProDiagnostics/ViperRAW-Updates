@@ -1,12 +1,12 @@
 {
   "product": "Viper RAW",
   "installId": "",
-  "version": "2026.12.28.07",
+  "version": "2026.12.28.08",
   "notes": [
-    "RAW photos start from the camera's own tone and color; Auto Edit adds depth and separation, frames tighter and toward the side the animal faces, with a Facing control"
+    "Auto Edit studies each photo and offers edits from basic to finished; stronger background blur, clean subject edges, Backdrop layer, camera data and print size"
   ],
-  "date": "2026-12-29T01:57:33.065Z",
-  "url": "https://github.com/ViperProDiagnostics/ViperRAW-Updates/releases/download/base-2026.12.28.07/web.zip",
-  "sha256": "235f545b523e79b1dc513237656539cc99e96cfe387082b72de3f40904b0780e",
-  "size": 47392375
+  "date": "2026-12-29T03:13:39.538Z",
+  "url": "https://github.com/ViperProDiagnostics/ViperRAW-Updates/releases/download/base-2026.12.28.08/web.zip",
+  "sha256": "0de2f269e85ca87dbb3176315a989816ffd2bcb8eb7fb2aa530e74a900807163",
+  "size": 47398361
 }
